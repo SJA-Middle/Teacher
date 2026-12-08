@@ -1,5 +1,5 @@
 // 새 주소(middle.sjadream.co.kr/Teacher/)로 옮겼습니다. 예전에 저장해 둔 화면을 모두 지우고 새 주소로 보냅니다.
-const TO = 'https://middle.sjadream.co.kr/Teacher/';
+const TO = 'https://middle.sjadream.co.kr/Teacher/?from=gh';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => {
   e.waitUntil((async () => {

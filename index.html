@@ -6,14 +6,15 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#2b5fb4">
 <meta http-equiv="refresh" content="0;url=https://middle.sjadream.co.kr/Teacher/">
-<link rel="canonical" href="https://middle.sjadream.co.kr/Teacher/">
+<link rel="canonical" href="https://middle.sjadream.co.kr/Teacher/?from=gh">
 <style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#e3eefc;font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#17325f;text-align:center}a{color:#2b5fb4;font-weight:700}</style>
 </head><body>
 <div><p>새 주소로 이동하고 있습니다…</p>
-<p><a id="go" href="https://middle.sjadream.co.kr/Teacher/">자동으로 넘어가지 않으면 여기를 눌러 주세요</a></p></div>
+<p><a id="go" href="https://middle.sjadream.co.kr/Teacher/?from=gh">자동으로 넘어가지 않으면 여기를 눌러 주세요</a></p></div>
 <script>
 (function(){
-  var to='https://middle.sjadream.co.kr/Teacher/'+location.search+location.hash;
+  var q=location.search;q=(q?q+'&':'?')+'from=gh';
+  var to='https://middle.sjadream.co.kr/Teacher/'+q+location.hash;
   document.getElementById('go').href=to;
   try{ if('serviceWorker' in navigator){ navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.update();});}); } }catch(e){}
   location.replace(to);
